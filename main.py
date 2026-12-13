@@ -1,19 +1,19 @@
-"""What the fridge light witnessed at 3 a.m., in one line."""
+"""A home-bench copycat of a bright citrus-rose perfume."""
 
-# The light sees everything and, mercifully, judges nothing out loud.
-WITNESS_LINE = "3:07 a.m.: he ate shredded cheese from the bag, whispered 'we never speak of this,' and closed me like a witness protection program."
+# Measured in drops and patience: the maceration does the heavy lifting.
+RECIPE_TEXT = "Into 10 ml perfumer's alcohol add: 8 drops sweet orange, 4 drops grapefruit, 3 drops litchi fragrance oil, 6 drops rose absolute, 5 drops jasmine, 4 drops patchouli, 3 drops vanilla, 2 drops white musk. Swirl gently, rest 48 hours in dark glass, shake once daily, then macerate 14 days. Chill 24 hours, filter through coffee paper into a spray vial. Two sprays give the bright citrus-rose opening over a soft patchouli-vanilla base: fresh, polished, close to the original's sparkle without the boutique price."
 
 
-def testify():
+def bottle_the_blend():
     try:
-        transcript = open('/output/entry.txt', 'w', encoding='utf-8')
+        vial = open('/output/entry.txt', 'w', encoding='utf-8')
     except OSError:
         import os
         os.makedirs('output', exist_ok=True)
-        transcript = open('output/entry.txt', 'w', encoding='utf-8')
-    with transcript:
-        transcript.write(WITNESS_LINE)
-    print(WITNESS_LINE)
+        vial = open('output/entry.txt', 'w', encoding='utf-8')
+    with vial:
+        vial.write(RECIPE_TEXT)
+    print(RECIPE_TEXT)
 
 
-testify()
+bottle_the_blend()
