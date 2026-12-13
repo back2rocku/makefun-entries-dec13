@@ -1,19 +1,19 @@
-"""A game character reviews the player who keeps steering them."""
+"""A tired wallet reviews the spending habits of its owner."""
 
-# Filed from inside the save file, where every reload is remembered.
-CHARACTER_REVIEW = "★★☆☆☆ He reloads after every death like I chose the cliff, hoards 99 potions he will never drink, and calls walking me into the same trap twice 'recon'."
+# Every receipt tells the same story, just with different timestamps.
+WALLET_REVIEW = "★★☆☆☆ 2 a.m. impulse buys, three subscriptions he swears he cancelled, and he still pats his pocket like I am the one who lost the money."
 
 
-def post_the_review():
+def publish_the_review():
     try:
-        noticeboard = open('/output/entry.txt', 'w', encoding='utf-8')
+        corkboard = open('/output/entry.txt', 'w', encoding='utf-8')
     except OSError:
         import os
         os.makedirs('output', exist_ok=True)
-        noticeboard = open('output/entry.txt', 'w', encoding='utf-8')
-    with noticeboard:
-        noticeboard.write(CHARACTER_REVIEW)
-    print(CHARACTER_REVIEW)
+        corkboard = open('output/entry.txt', 'w', encoding='utf-8')
+    with corkboard:
+        corkboard.write(WALLET_REVIEW)
+    print(WALLET_REVIEW)
 
 
-post_the_review()
+publish_the_review()
