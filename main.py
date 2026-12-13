@@ -1,19 +1,19 @@
-"""The official explanation for the 400-line hello-world config."""
+"""A game character reviews the player who keeps steering them."""
 
-# Somewhere in those 400 lines, a printer is being apologized to.
-CONFIG_EXCUSE = "Line 1 prints hello world, line 2 apologizes to the printer, and lines 3 to 400 are the committee minutes approving the apology."
+# Filed from inside the save file, where every reload is remembered.
+CHARACTER_REVIEW = "★★☆☆☆ He reloads after every death like I chose the cliff, hoards 99 potions he will never drink, and calls walking me into the same trap twice 'recon'."
 
 
-def print_the_excuse():
+def post_the_review():
     try:
-        ledger = open('/output/entry.txt', 'w', encoding='utf-8')
+        noticeboard = open('/output/entry.txt', 'w', encoding='utf-8')
     except OSError:
         import os
         os.makedirs('output', exist_ok=True)
-        ledger = open('output/entry.txt', 'w', encoding='utf-8')
-    with ledger:
-        ledger.write(CONFIG_EXCUSE)
-    print(CONFIG_EXCUSE)
+        noticeboard = open('output/entry.txt', 'w', encoding='utf-8')
+    with noticeboard:
+        noticeboard.write(CHARACTER_REVIEW)
+    print(CHARACTER_REVIEW)
 
 
-print_the_excuse()
+post_the_review()
